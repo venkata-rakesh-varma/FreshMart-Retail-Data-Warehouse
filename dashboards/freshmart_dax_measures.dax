@@ -1,0 +1,127 @@
+// =============================================================================
+// FreshMart Enterprise Retail Data Warehouse
+// Phase 9: Power BI DAX Measures (Reconciled with SQL Marts)
+// =============================================================================
+
+// --- Core Sales KPIs (Excludes Cancelled Orders) ---
+Gross Revenue =
+CALCULATE(
+    SUM(fact_sales[gross_amount]),
+    fact_sales[is_cancelled] = FALSE()
+)
+
+Total Discounts =
+CALCULATE(
+    SUM(fact_sales[discount_amount]),
+    fact_sales[is_cancelled] = FALSE()
+)
+
+Net Order Revenue =
+CALCULATE(
+    SUM(fact_sales[net_amount]),
+    fact_sales[is_cancelled] = FALSE()
+)
+
+Total Refunds =
+SUM(fact_returns[refund_amount])
+
+Net Revenue After Returns =
+[Net Order Revenue] - [Total Refunds]
+
+Gross Margin =
+CALCULATE(
+    SUM(fact_sales[gross_margin_amount]),
+    fact_sales[is_cancelled] = FALSE()
+)
+
+Gross Margin % =
+DIVIDE([Gross Margin], [Net Order Revenue], 0)
+
+Total Orders =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales[order_id]),
+    fact_sales[is_cancelled] = FALSE()
+)
+
+Cancelled Orders =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales[order_id]),
+    fact_sales[is_cancelled] = TRUE()
+)
+
+Units Sold =
+CALCULATE(
+    SUM(fact_sales[quantity]),
+    fact_sales[is_cancelled] = FALSE()
+)
+
+Average Order Value (AOV) =
+DIVIDE([Net Order Revenue], [Total Orders], 0)
+
+// --- Return KPIs ---
+Units Returned =
+SUM(fact_returns[return_quantity])
+
+Return Rate % =
+DIVIDE([Units Returned], [Units Sold], 0)
+
+// --- Channel KPIs ---
+Online Revenue =
+CALCULATE(
+    [Net Order Revenue],
+    dim_channel[channel_name] = "Online"
+)
+
+In-Store Revenue =
+CALCULATE(
+    [Net Order Revenue],
+    dim_channel[channel_name] = "In-Store"
+)
+
+Online Revenue Share % =
+DIVIDE([Online Revenue], [Net Order Revenue], 0)
+
+// --- Inventory KPIs (Semi-Additive! Always evaluate at Latest Snapshot) ---
+Latest Snapshot Date Key =
+MAX(fact_inventory[date_key])
+
+Current Units On Hand =
+VAR MaxKey = [Latest Snapshot Date Key]
+RETURN
+CALCULATE(
+    SUM(fact_inventory[quantity_on_hand]),
+    fact_inventory[date_key] = MaxKey
+)
+
+Current Stock Value (Cost) =
+VAR MaxKey = [Latest Snapshot Date Key]
+RETURN
+CALCULATE(
+    SUM(fact_inventory[stock_value_at_cost]),
+    fact_inventory[date_key] = MaxKey
+)
+
+Current Low Stock SKUs =
+VAR MaxKey = [Latest Snapshot Date Key]
+RETURN
+CALCULATE(
+    COUNTROWS(fact_inventory),
+    fact_inventory[date_key] = MaxKey,
+    fact_inventory[is_low_stock] = TRUE()
+)
+
+Current Out Of Stock SKUs =
+VAR MaxKey = [Latest Snapshot Date Key]
+RETURN
+CALCULATE(
+    COUNTROWS(fact_inventory),
+    fact_inventory[date_key] = MaxKey,
+    fact_inventory[is_out_of_stock] = TRUE()
+)
+
+// --- Time Intelligence ---
+Net Revenue YoY % =
+VAR PrevYearRev =
+    CALCULATE([Net Order Revenue], SAMEPERIODLASTYEAR(dim_date[full_date]))
+RETURN
+DIVIDE([Net Order Revenue] - PrevYearRev, PrevYearRev, 0)

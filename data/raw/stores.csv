@@ -1,0 +1,21 @@
+store_id,store_name,city,state,store_type,opened_date
+S001,FreshMart Hyderabad 1,Hyderabad,Telangana,Flagship,2018-06-10
+S002,FreshMart Vijayawada 1,Vijayawada,Andhra Pradesh,Standard,2021-10-25
+S003,FreshMart Visakhapatnam 1,Visakhapatnam,Andhra Pradesh,Mall,2021-03-24
+S004,FreshMart Bengaluru 1,Bengaluru,Karnataka,Standard,2020-02-29
+S005,FreshMart Chennai 1,Chennai,Tamil Nadu,Standard,2020-02-19
+S006,FreshMart Pune 1,Pune,Maharashtra,Mall,2022-03-26
+S007,FreshMart Mumbai 1,Mumbai,Maharashtra,Standard,2018-06-04
+S008,FreshMart Kochi 1,Kochi,Kerala,Standard,2021-06-09
+S009,FreshMart Coimbatore 1,Coimbatore,Tamil Nadu,Mall,2018-12-29
+S010,FreshMart Mysuru 1,Mysuru,Karnataka,Standard,2018-06-19
+S011,FreshMart Hyderabad 2,Hyderabad,Telangana,Flagship,2020-08-05
+S012,FreshMart Vijayawada 2,Vijayawada,Andhra Pradesh,Mall,2022-10-23
+S013,FreshMart Visakhapatnam 2,Visakhapatnam,Andhra Pradesh,Standard,2021-08-17
+S014,FreshMart Bengaluru 2,Bengaluru,Karnataka,Standard,2021-10-02
+S015,FreshMart Chennai 2,Chennai,Tamil Nadu,Mall,2021-07-15
+S016,FreshMart Pune 2,Pune,Maharashtra,Standard,2021-11-15
+S017,FreshMart Mumbai 2,Mumbai,Maharashtra,Standard,2020-07-12
+S018,FreshMart Kochi 2,Kochi,Kerala,Mall,2018-08-19
+S019,FreshMart Coimbatore 2,Coimbatore,Tamil Nadu,Standard,2022-02-20
+S020,FreshMart Mysuru 2,Mysuru,Karnataka,Standard,2020-03-21

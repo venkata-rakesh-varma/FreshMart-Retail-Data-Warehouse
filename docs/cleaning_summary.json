@@ -1,0 +1,120 @@
+{
+  "executed_at": "2026-12-30 22:19:26",
+  "source_dir": "data/raw",
+  "processed_dir": "data/processed",
+  "rejected_dir": "data/rejected",
+  "totals": {
+    "datasets": 10,
+    "raw_rows": 179927,
+    "clean_rows": 179927,
+    "rejected_rows": 0
+  },
+  "reconciliation": {
+    "order_items_net_total": 370379765.13,
+    "payments_total": 370379765.13,
+    "payment_vs_items_diff": 0.0
+  },
+  "datasets": [
+    {
+      "dataset": "customers",
+      "raw_rows": 2500,
+      "clean_rows": 2500,
+      "rejected_rows": 0,
+      "flags": {
+        "dq_flag_underage_signup": 76
+      },
+      "clean_file": "data/processed/customers_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "customer_updates",
+      "raw_rows": 600,
+      "clean_rows": 600,
+      "rejected_rows": 0,
+      "flags": {
+        "dq_flag_before_signup": 33
+      },
+      "clean_file": "data/processed/customer_updates_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "products",
+      "raw_rows": 200,
+      "clean_rows": 200,
+      "rejected_rows": 0,
+      "flags": {
+        "dq_flag_negative_margin": 0
+      },
+      "clean_file": "data/processed/products_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "stores",
+      "raw_rows": 20,
+      "clean_rows": 20,
+      "rejected_rows": 0,
+      "flags": {},
+      "clean_file": "data/processed/stores_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "orders",
+      "raw_rows": 10000,
+      "clean_rows": 10000,
+      "rejected_rows": 0,
+      "flags": {
+        "dq_flag_before_signup": 1331
+      },
+      "clean_file": "data/processed/orders_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "order_items",
+      "raw_rows": 30015,
+      "clean_rows": 30015,
+      "rejected_rows": 0,
+      "flags": {},
+      "clean_file": "data/processed/order_items_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "payments",
+      "raw_rows": 10000,
+      "clean_rows": 10000,
+      "rejected_rows": 0,
+      "flags": {},
+      "clean_file": "data/processed/payments_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "returns",
+      "raw_rows": 592,
+      "clean_rows": 592,
+      "rejected_rows": 0,
+      "flags": {},
+      "clean_file": "data/processed/returns_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "inventory_snapshots",
+      "raw_rows": 96000,
+      "clean_rows": 96000,
+      "rejected_rows": 0,
+      "flags": {},
+      "clean_file": "data/processed/inventory_snapshots_clean.csv",
+      "rejected_file": null
+    },
+    {
+      "dataset": "web_events",
+      "raw_rows": 30000,
+      "clean_rows": 30000,
+      "rejected_rows": 0,
+      "flags": {
+        "nullable_customer_id_anonymous": 8507,
+        "nullable_product_id_none": 9840
+      },
+      "clean_file": "data/processed/web_events_clean.csv",
+      "rejected_file": null
+    }
+  ]
+}

@@ -1,0 +1,2025 @@
+{
+  "generated_at": "2026-12-30 22:19:26",
+  "source_dir": "data/raw",
+  "totals": {
+    "datasets": 10,
+    "total_rows": 179927,
+    "total_size_kb": 8687.17
+  },
+  "dataset_profiles": [
+    {
+      "dataset": "customers",
+      "file_name": "customers.csv",
+      "file_size_kb": 270.71,
+      "memory_usage_kb": 1318.11,
+      "row_count": 2500,
+      "column_count": 10,
+      "columns": [
+        {
+          "column": "customer_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2500,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "C00001",
+            "C00002",
+            "C00003"
+          ]
+        },
+        {
+          "column": "customer_name",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 280,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Vihaan Mohan",
+            "Vivaan Nair",
+            "Neha Kumar"
+          ]
+        },
+        {
+          "column": "email",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2500,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "customer00001@example.com",
+            "customer00002@example.com",
+            "customer00003@example.com"
+          ]
+        },
+        {
+          "column": "phone",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2500,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "9803410709",
+            "9899100857",
+            "9161128001"
+          ]
+        },
+        {
+          "column": "date_of_birth",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2321,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "1985-03-24",
+            "1979-05-02",
+            "2001-02-18"
+          ]
+        },
+        {
+          "column": "gender",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 3,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Male",
+            "Male",
+            "Male"
+          ]
+        },
+        {
+          "column": "city",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Pune",
+            "Chennai",
+            "Vijayawada"
+          ]
+        },
+        {
+          "column": "state",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 6,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Maharashtra",
+            "Tamil Nadu",
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "column": "signup_date",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 1358,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2024-03-21",
+            "2021-04-27",
+            "2025-11-07"
+          ]
+        },
+        {
+          "column": "loyalty_tier",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 4,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Bronze",
+            "Silver",
+            "Gold"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "customer_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 2500,
+        "is_valid": true
+      },
+      "natural_key_checks": [
+        {
+          "columns": [
+            "email"
+          ],
+          "duplicate_rows_involved": 0,
+          "is_unique": true
+        }
+      ],
+      "date_profile": [
+        {
+          "column": "date_of_birth",
+          "invalid_count": 0,
+          "min_date": "1970-01-05 00:00:00",
+          "max_date": "2011-01-21 00:00:00"
+        },
+        {
+          "column": "signup_date",
+          "invalid_count": 0,
+          "min_date": "2021-01-01 00:00:00",
+          "max_date": "2025-12-27 00:00:00"
+        }
+      ],
+      "numeric_profile": [
+        {
+          "column": "phone",
+          "min": 9100890994.0,
+          "p25": 9327211335.5,
+          "median": 9561231660.0,
+          "mean": 9556204714.9532,
+          "p75": 9777355947.75,
+          "max": 9999952530.0,
+          "std": 261596227.7135,
+          "zero_count": 0,
+          "negative_count": 0
+        }
+      ],
+      "categorical_profile": {
+        "gender": {
+          "Male": 1252,
+          "Female": 1170,
+          "Other": 78
+        },
+        "state": {
+          "Andhra Pradesh": 528,
+          "Maharashtra": 525,
+          "Tamil Nadu": 501,
+          "Karnataka": 456,
+          "Kerala": 253,
+          "Telangana": 237
+        },
+        "loyalty_tier": {
+          "Bronze": 1142,
+          "Silver": 785,
+          "Gold": 415,
+          "Platinum": 158
+        }
+      }
+    },
+    {
+      "dataset": "customer_updates",
+      "file_name": "customer_updates.csv",
+      "file_size_kb": 41.96,
+      "memory_usage_kb": 238.88,
+      "row_count": 600,
+      "column_count": 7,
+      "columns": [
+        {
+          "column": "update_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 600,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "CU00131",
+            "CU00222",
+            "CU00578"
+          ]
+        },
+        {
+          "column": "customer_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 600,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "C00140",
+            "C00785",
+            "C02100"
+          ]
+        },
+        {
+          "column": "effective_timestamp",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 401,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2025-01-03 00:00:00",
+            "2025-01-03 00:00:00",
+            "2025-01-04 00:00:00"
+          ]
+        },
+        {
+          "column": "attribute_name",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 1,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "city",
+            "city",
+            "city"
+          ]
+        },
+        {
+          "column": "old_value",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Bengaluru",
+            "Mysuru",
+            "Mumbai"
+          ]
+        },
+        {
+          "column": "new_value",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Visakhapatnam",
+            "Pune",
+            "Vijayawada"
+          ]
+        },
+        {
+          "column": "change_source",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 3,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Call Centre",
+            "Customer Portal",
+            "Store Update"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "update_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 600,
+        "is_valid": true
+      },
+      "natural_key_checks": [],
+      "date_profile": [
+        {
+          "column": "effective_timestamp",
+          "invalid_count": 0,
+          "min_date": "2025-01-03 00:00:00",
+          "max_date": "2026-11-29 00:00:00"
+        }
+      ],
+      "numeric_profile": [],
+      "categorical_profile": {
+        "attribute_name": {
+          "city": 600
+        },
+        "change_source": {
+          "Customer Portal": 211,
+          "Store Update": 201,
+          "Call Centre": 188
+        }
+      }
+    },
+    {
+      "dataset": "products",
+      "file_name": "products.csv",
+      "file_size_kb": 11.8,
+      "memory_usage_kb": 49.63,
+      "row_count": 200,
+      "column_count": 8,
+      "columns": [
+        {
+          "column": "product_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 200,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "P0001",
+            "P0002",
+            "P0003"
+          ]
+        },
+        {
+          "column": "product_name",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 200,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Rice 1",
+            "Cooking Oil 1",
+            "Flour 1"
+          ]
+        },
+        {
+          "column": "category",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Groceries",
+            "Groceries",
+            "Groceries"
+          ]
+        },
+        {
+          "column": "brand",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "DailyChoice",
+            "DailyChoice",
+            "UrbanLeaf"
+          ]
+        },
+        {
+          "column": "unit_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 199,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "8272.81",
+            "7409.0",
+            "5532.49"
+          ]
+        },
+        {
+          "column": "cost_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 200,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "4541.14",
+            "5327.45",
+            "4428.73"
+          ]
+        },
+        {
+          "column": "reorder_level",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 50,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "56",
+            "29",
+            "39"
+          ]
+        },
+        {
+          "column": "is_active",
+          "dtype": "bool",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 1,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "True",
+            "True",
+            "True"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "product_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 200,
+        "is_valid": true
+      },
+      "natural_key_checks": [
+        {
+          "columns": [
+            "product_name"
+          ],
+          "duplicate_rows_involved": 0,
+          "is_unique": true
+        }
+      ],
+      "date_profile": [],
+      "numeric_profile": [
+        {
+          "column": "unit_price",
+          "min": 64.36,
+          "p25": 2257.4925,
+          "median": 4254.385,
+          "mean": 4301.4628,
+          "p75": 6518.625,
+          "max": 8451.44,
+          "std": 2455.363,
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        {
+          "column": "cost_price",
+          "min": 48.55,
+          "p25": 1475.005,
+          "median": 2681.75,
+          "mean": 2809.9934,
+          "p75": 4213.3925,
+          "max": 6467.1,
+          "std": 1624.7401,
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        {
+          "column": "reorder_level",
+          "min": 10.0,
+          "p25": 22.75,
+          "median": 35.0,
+          "mean": 34.765,
+          "p75": 47.0,
+          "max": 59.0,
+          "std": 14.434,
+          "zero_count": 0,
+          "negative_count": 0
+        }
+      ],
+      "categorical_profile": {
+        "category": {
+          "Groceries": 40,
+          "Electronics": 40,
+          "Home & Kitchen": 40,
+          "Fashion": 40,
+          "Personal Care": 40
+        },
+        "brand": {
+          "Nova": 52,
+          "UrbanLeaf": 39,
+          "DailyChoice": 38,
+          "HomePro": 36,
+          "BrightWay": 35
+        },
+        "is_active": {
+          "True": 200
+        }
+      }
+    },
+    {
+      "dataset": "stores",
+      "file_name": "stores.csv",
+      "file_size_kb": 1.32,
+      "memory_usage_kb": 7.02,
+      "row_count": 20,
+      "column_count": 6,
+      "columns": [
+        {
+          "column": "store_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 20,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "column": "store_name",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 20,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "FreshMart Hyderabad 1",
+            "FreshMart Vijayawada 1",
+            "FreshMart Visakhapatnam 1"
+          ]
+        },
+        {
+          "column": "city",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Hyderabad",
+            "Vijayawada",
+            "Visakhapatnam"
+          ]
+        },
+        {
+          "column": "state",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 6,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Telangana",
+            "Andhra Pradesh",
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "column": "store_type",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 3,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Flagship",
+            "Standard",
+            "Mall"
+          ]
+        },
+        {
+          "column": "opened_date",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 20,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2018-06-10",
+            "2021-10-25",
+            "2021-03-24"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "store_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 20,
+        "is_valid": true
+      },
+      "natural_key_checks": [
+        {
+          "columns": [
+            "store_name"
+          ],
+          "duplicate_rows_involved": 0,
+          "is_unique": true
+        }
+      ],
+      "date_profile": [
+        {
+          "column": "opened_date",
+          "invalid_count": 0,
+          "min_date": "2018-06-04 00:00:00",
+          "max_date": "2022-10-23 00:00:00"
+        }
+      ],
+      "numeric_profile": [],
+      "categorical_profile": {
+        "state": {
+          "Andhra Pradesh": 4,
+          "Karnataka": 4,
+          "Tamil Nadu": 4,
+          "Maharashtra": 4,
+          "Telangana": 2,
+          "Kerala": 2
+        },
+        "store_type": {
+          "Standard": 12,
+          "Mall": 6,
+          "Flagship": 2
+        }
+      }
+    },
+    {
+      "dataset": "orders",
+      "file_name": "orders.csv",
+      "file_size_kb": 566.56,
+      "memory_usage_kb": 3379.12,
+      "row_count": 10000,
+      "column_count": 6,
+      "columns": [
+        {
+          "column": "order_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10000,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "O000001",
+            "O000002",
+            "O000003"
+          ]
+        },
+        {
+          "column": "customer_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2455,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "C02365",
+            "C01240",
+            "C01583"
+          ]
+        },
+        {
+          "column": "order_timestamp",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 9957,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2026-04-20 19:36:00",
+            "2025-11-03 14:22:00",
+            "2026-11-28 12:34:00"
+          ]
+        },
+        {
+          "column": "store_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 20,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "S001",
+            "S008",
+            "S010"
+          ]
+        },
+        {
+          "column": "channel",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Online",
+            "Online",
+            "Online"
+          ]
+        },
+        {
+          "column": "order_status",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Shipped",
+            "Delivered",
+            "Delivered"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "order_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 10000,
+        "is_valid": true
+      },
+      "natural_key_checks": [],
+      "date_profile": [
+        {
+          "column": "order_timestamp",
+          "invalid_count": 0,
+          "min_date": "2024-01-01 10:23:00",
+          "max_date": "2026-12-15 21:09:00"
+        }
+      ],
+      "numeric_profile": [],
+      "categorical_profile": {
+        "channel": {
+          "In-Store": 5793,
+          "Online": 4207
+        },
+        "order_status": {
+          "Delivered": 7622,
+          "Shipped": 975,
+          "Processing": 723,
+          "Cancelled": 410,
+          "Returned": 270
+        }
+      }
+    },
+    {
+      "dataset": "order_items",
+      "file_name": "order_items.csv",
+      "file_size_kb": 1160.65,
+      "memory_usage_kb": 5627.94,
+      "row_count": 30015,
+      "column_count": 6,
+      "columns": [
+        {
+          "column": "order_item_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 30015,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "OI0000001",
+            "OI0000002",
+            "OI0000003"
+          ]
+        },
+        {
+          "column": "order_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10000,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "O000001",
+            "O000001",
+            "O000001"
+          ]
+        },
+        {
+          "column": "product_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 200,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "P0169",
+            "P0156",
+            "P0117"
+          ]
+        },
+        {
+          "column": "quantity",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "3",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "column": "unit_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 199,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "4676.94",
+            "689.87",
+            "1277.18"
+          ]
+        },
+        {
+          "column": "discount_amount",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2158,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "0.0",
+            "68.99",
+            "383.15"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "order_item_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 30015,
+        "is_valid": true
+      },
+      "natural_key_checks": [
+        {
+          "columns": [
+            "order_id",
+            "product_id"
+          ],
+          "duplicate_rows_involved": 0,
+          "is_unique": true
+        }
+      ],
+      "date_profile": [],
+      "numeric_profile": [
+        {
+          "column": "quantity",
+          "min": 1.0,
+          "p25": 2.0,
+          "median": 3.0,
+          "mean": 3.02,
+          "p75": 4.0,
+          "max": 5.0,
+          "std": 1.4129,
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        {
+          "column": "unit_price",
+          "min": 64.36,
+          "p25": 2238.87,
+          "median": 4233.77,
+          "mean": 4289.641,
+          "p75": 6513.91,
+          "max": 8451.44,
+          "std": 2446.2096,
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        {
+          "column": "discount_amount",
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 139.27,
+          "mean": 620.2408,
+          "p75": 862.29,
+          "max": 6338.58,
+          "std": 976.394,
+          "zero_count": 13408,
+          "negative_count": 0
+        }
+      ],
+      "categorical_profile": {}
+    },
+    {
+      "dataset": "payments",
+      "file_name": "payments.csv",
+      "file_size_kb": 581.48,
+      "memory_usage_kb": 2917.95,
+      "row_count": 10000,
+      "column_count": 6,
+      "columns": [
+        {
+          "column": "payment_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10000,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "PAY000001",
+            "PAY000002",
+            "PAY000003"
+          ]
+        },
+        {
+          "column": "order_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 10000,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "O000001",
+            "O000002",
+            "O000003"
+          ]
+        },
+        {
+          "column": "payment_timestamp",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 9957,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2026-04-20 19:36:00",
+            "2025-11-03 14:22:00",
+            "2026-11-28 12:34:00"
+          ]
+        },
+        {
+          "column": "payment_method",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "UPI",
+            "UPI",
+            "Credit Card"
+          ]
+        },
+        {
+          "column": "payment_amount",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 9497,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "56775.14",
+            "61273.96",
+            "51557.53"
+          ]
+        },
+        {
+          "column": "payment_status",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 3,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Paid",
+            "Paid",
+            "Paid"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "payment_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 10000,
+        "is_valid": true
+      },
+      "natural_key_checks": [
+        {
+          "columns": [
+            "order_id"
+          ],
+          "duplicate_rows_involved": 0,
+          "is_unique": true
+        }
+      ],
+      "date_profile": [
+        {
+          "column": "payment_timestamp",
+          "invalid_count": 0,
+          "min_date": "2024-01-01 10:23:00",
+          "max_date": "2026-12-15 21:09:00"
+        }
+      ],
+      "numeric_profile": [
+        {
+          "column": "payment_amount",
+          "min": 54.71,
+          "p25": 17575.63,
+          "median": 33810.465,
+          "mean": 37037.9765,
+          "p75": 52671.405,
+          "max": 138465.28,
+          "std": 24271.9031,
+          "zero_count": 0,
+          "negative_count": 0
+        }
+      ],
+      "categorical_profile": {
+        "payment_method": {
+          "UPI": 3877,
+          "Credit Card": 1952,
+          "Debit Card": 1765,
+          "Cash": 1610,
+          "Net Banking": 796
+        },
+        "payment_status": {
+          "Paid": 9320,
+          "Failed": 410,
+          "Refunded": 270
+        }
+      }
+    },
+    {
+      "dataset": "returns",
+      "file_name": "returns.csv",
+      "file_size_kb": 39.88,
+      "memory_usage_kb": 209.81,
+      "row_count": 592,
+      "column_count": 8,
+      "columns": [
+        {
+          "column": "return_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 592,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "R000001",
+            "R000002",
+            "R000003"
+          ]
+        },
+        {
+          "column": "order_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 576,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "O008841",
+            "O001524",
+            "O006775"
+          ]
+        },
+        {
+          "column": "order_item_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 592,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "OI0026562",
+            "OI0004651",
+            "OI0020445"
+          ]
+        },
+        {
+          "column": "return_date",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 463,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2024-07-07",
+            "2026-08-03",
+            "2025-08-09"
+          ]
+        },
+        {
+          "column": "return_quantity",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "column": "refund_amount",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 528,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2868.85",
+            "1695.75",
+            "2779.68"
+          ]
+        },
+        {
+          "column": "return_reason",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Damaged",
+            "Quality Issue",
+            "Quality Issue"
+          ]
+        },
+        {
+          "column": "return_status",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 2,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Completed",
+            "Completed",
+            "Completed"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "return_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 592,
+        "is_valid": true
+      },
+      "natural_key_checks": [],
+      "date_profile": [
+        {
+          "column": "return_date",
+          "invalid_count": 0,
+          "min_date": "2024-01-09 00:00:00",
+          "max_date": "2027-01-05 00:00:00"
+        }
+      ],
+      "numeric_profile": [
+        {
+          "column": "return_quantity",
+          "min": 1.0,
+          "p25": 1.0,
+          "median": 2.0,
+          "mean": 2.0794,
+          "p75": 3.0,
+          "max": 5.0,
+          "std": 1.2114,
+          "zero_count": 0,
+          "negative_count": 0
+        },
+        {
+          "column": "refund_amount",
+          "min": 61.14,
+          "p25": 2961.0675,
+          "median": 6387.53,
+          "mean": 8321.6452,
+          "p75": 11993.925,
+          "max": 40300.5,
+          "std": 7128.2731,
+          "zero_count": 0,
+          "negative_count": 0
+        }
+      ],
+      "categorical_profile": {
+        "return_reason": {
+          "Size Issue": 131,
+          "Wrong Item": 128,
+          "Quality Issue": 116,
+          "Damaged": 109,
+          "Not as Expected": 108
+        },
+        "return_status": {
+          "Completed": 437,
+          "Approved": 155
+        }
+      }
+    },
+    {
+      "dataset": "inventory_snapshots",
+      "file_name": "inventory_snapshots.csv",
+      "file_size_kb": 3809.64,
+      "memory_usage_kb": 22687.63,
+      "row_count": 96000,
+      "column_count": 6,
+      "columns": [
+        {
+          "column": "inventory_snapshot_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 96000,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "INV00000001",
+            "INV00000002",
+            "INV00000003"
+          ]
+        },
+        {
+          "column": "snapshot_date",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 24,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2025-01-31",
+            "2025-02-28",
+            "2025-03-31"
+          ]
+        },
+        {
+          "column": "store_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 20,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "S001",
+            "S001",
+            "S001"
+          ]
+        },
+        {
+          "column": "product_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 200,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "P0001",
+            "P0001",
+            "P0001"
+          ]
+        },
+        {
+          "column": "quantity_on_hand",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 285,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "64",
+            "62",
+            "36"
+          ]
+        },
+        {
+          "column": "reorder_level",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 50,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "56",
+            "56",
+            "56"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "inventory_snapshot_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 96000,
+        "is_valid": true
+      },
+      "natural_key_checks": [
+        {
+          "columns": [
+            "snapshot_date",
+            "store_id",
+            "product_id"
+          ],
+          "duplicate_rows_involved": 0,
+          "is_unique": true
+        }
+      ],
+      "date_profile": [
+        {
+          "column": "snapshot_date",
+          "invalid_count": 0,
+          "min_date": "2025-01-31 00:00:00",
+          "max_date": "2026-12-31 00:00:00"
+        }
+      ],
+      "numeric_profile": [
+        {
+          "column": "quantity_on_hand",
+          "min": 0.0,
+          "p25": 78.0,
+          "median": 134.0,
+          "mean": 134.5571,
+          "p75": 192.0,
+          "max": 284.0,
+          "std": 68.9856,
+          "zero_count": 795,
+          "negative_count": 0
+        },
+        {
+          "column": "reorder_level",
+          "min": 10.0,
+          "p25": 22.75,
+          "median": 35.0,
+          "mean": 34.765,
+          "p75": 47.0,
+          "max": 59.0,
+          "std": 14.398,
+          "zero_count": 0,
+          "negative_count": 0
+        }
+      ],
+      "categorical_profile": {}
+    },
+    {
+      "dataset": "web_events",
+      "file_name": "web_events.csv",
+      "file_size_kb": 2203.17,
+      "memory_usage_kb": 13148.62,
+      "row_count": 30000,
+      "column_count": 8,
+      "columns": [
+        {
+          "column": "event_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 30000,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "WE0000001",
+            "WE0000002",
+            "WE0000003"
+          ]
+        },
+        {
+          "column": "session_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 11008,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "SES006814",
+            "SES002741",
+            "SES007640"
+          ]
+        },
+        {
+          "column": "customer_id",
+          "dtype": "str",
+          "null_count": 8507,
+          "null_pct": 28.36,
+          "distinct_count": 2500,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "C01564",
+            "C01462",
+            "C00235"
+          ]
+        },
+        {
+          "column": "event_timestamp",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 29993,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "2025-04-14 11:43:12",
+            "2024-08-23 04:59:55",
+            "2024-06-02 06:54:57"
+          ]
+        },
+        {
+          "column": "event_type",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 6,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "product_view",
+            "product_view",
+            "purchase"
+          ]
+        },
+        {
+          "column": "product_id",
+          "dtype": "str",
+          "null_count": 9840,
+          "null_pct": 32.8,
+          "distinct_count": 200,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "P0101",
+            "P0048",
+            "P0088"
+          ]
+        },
+        {
+          "column": "device_type",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 3,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Desktop",
+            "Mobile",
+            "Mobile"
+          ]
+        },
+        {
+          "column": "source",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_count": 5,
+          "sentinel_count": 0,
+          "leading_trailing_ws_count": 0,
+          "sample_values": [
+            "Search",
+            "Email",
+            "Search"
+          ]
+        }
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key": {
+        "column": "event_id",
+        "exists": true,
+        "null_count": 0,
+        "duplicate_rows_involved": 0,
+        "distinct_count": 30000,
+        "is_valid": true
+      },
+      "natural_key_checks": [],
+      "date_profile": [
+        {
+          "column": "event_timestamp",
+          "invalid_count": 0,
+          "min_date": "2024-01-01 00:00:10",
+          "max_date": "2026-12-14 23:04:58"
+        }
+      ],
+      "numeric_profile": [],
+      "categorical_profile": {
+        "event_type": {
+          "page_view": 9665,
+          "product_view": 8976,
+          "add_to_cart": 3954,
+          "search": 3565,
+          "purchase": 2350,
+          "remove_from_cart": 1490
+        },
+        "device_type": {
+          "Mobile": 20348,
+          "Desktop": 8218,
+          "Tablet": 1434
+        },
+        "source": {
+          "Email": 6093,
+          "Direct": 6087,
+          "Social": 5960,
+          "Search": 5933,
+          "Referral": 5927
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "relationship": "orders.customer_id -> customers.customer_id",
+      "nullable": false,
+      "total_rows": 10000,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "orders.store_id -> stores.store_id",
+      "nullable": false,
+      "total_rows": 10000,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "order_items.order_id -> orders.order_id",
+      "nullable": false,
+      "total_rows": 30015,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "order_items.product_id -> products.product_id",
+      "nullable": false,
+      "total_rows": 30015,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "payments.order_id -> orders.order_id",
+      "nullable": false,
+      "total_rows": 10000,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "returns.order_id -> orders.order_id",
+      "nullable": false,
+      "total_rows": 592,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "returns.order_item_id -> order_items.order_item_id",
+      "nullable": false,
+      "total_rows": 592,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "customer_updates.customer_id -> customers.customer_id",
+      "nullable": false,
+      "total_rows": 600,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "inventory_snapshots.store_id -> stores.store_id",
+      "nullable": false,
+      "total_rows": 96000,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "inventory_snapshots.product_id -> products.product_id",
+      "nullable": false,
+      "total_rows": 96000,
+      "null_fk_count": 0,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "web_events.customer_id -> customers.customer_id",
+      "nullable": true,
+      "total_rows": 30000,
+      "null_fk_count": 8507,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    },
+    {
+      "relationship": "web_events.product_id -> products.product_id",
+      "nullable": true,
+      "total_rows": 30000,
+      "null_fk_count": 9840,
+      "orphan_count": 0,
+      "orphan_samples": [],
+      "status": "PASS"
+    }
+  ],
+  "business_rules": [
+    {
+      "dataset": "customers",
+      "rule": "Valid email format",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "customers",
+      "rule": "Phone is 10 numeric digits",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "customers",
+      "rule": "date_of_birth < signup_date",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "customers",
+      "rule": "Customer age at signup >= 13 years",
+      "violation_count": 76,
+      "severity": "WARNING",
+      "status": "WARNING",
+      "notes": ""
+    },
+    {
+      "dataset": "customer_updates",
+      "rule": "old_value != new_value",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "customer_updates",
+      "rule": "effective_timestamp >= customer.signup_date",
+      "violation_count": 33,
+      "severity": "WARNING",
+      "status": "WARNING",
+      "notes": "Synthetic update events may precede signup_date; inspect before SCD2."
+    },
+    {
+      "dataset": "customer_updates",
+      "rule": "old_value matches baseline customers attribute (single-step check)",
+      "violation_count": 0,
+      "severity": "INFO",
+      "status": "PASS",
+      "notes": "Multiple sequential updates per customer naturally cause subsequent old_values to differ from baseline."
+    },
+    {
+      "dataset": "products",
+      "rule": "unit_price > 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "products",
+      "rule": "cost_price > 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "products",
+      "rule": "unit_price >= cost_price (non-negative margin)",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "products",
+      "rule": "reorder_level >= 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "stores",
+      "rule": "opened_date not in future",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "orders",
+      "rule": "order_timestamp >= customer.signup_date",
+      "violation_count": 1331,
+      "severity": "WARNING",
+      "status": "WARNING",
+      "notes": "Common synthetic-data quirk when dates are sampled independently."
+    },
+    {
+      "dataset": "orders",
+      "rule": "order_timestamp >= store.opened_date",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": "Check whether orders exist before a store opened."
+    },
+    {
+      "dataset": "order_items",
+      "rule": "quantity > 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "order_items",
+      "rule": "unit_price > 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "order_items",
+      "rule": "discount_amount >= 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "order_items",
+      "rule": "discount_amount <= quantity * unit_price",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "order_items",
+      "rule": "order_items.unit_price matches products.unit_price",
+      "violation_count": 0,
+      "severity": "INFO",
+      "status": "PASS",
+      "notes": "Differences may reflect historical price changes or promotions."
+    },
+    {
+      "dataset": "orders",
+      "rule": "Every order has at least 1 order_item",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "payments",
+      "rule": "payment_amount >= 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "payments",
+      "rule": "payment_amount matches sum(order_items net_line_amount) within 0.05",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": "Max absolute difference: 0.00"
+    },
+    {
+      "dataset": "payments",
+      "rule": "payment_timestamp >= order_timestamp",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "payments",
+      "rule": "Cancelled orders with payment_status = Paid",
+      "violation_count": 0,
+      "severity": "INFO",
+      "status": "PASS",
+      "notes": "Important business-logic finding for revenue recognition & refund analysis."
+    },
+    {
+      "dataset": "returns",
+      "rule": "return_quantity > 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "returns",
+      "rule": "refund_amount >= 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "returns",
+      "rule": "returns.order_id matches order_items.order_id",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "returns",
+      "rule": "return_quantity <= order_items.quantity",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "returns",
+      "rule": "refund_amount <= order_items net_line_amount",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "returns",
+      "rule": "return_date >= order_timestamp date",
+      "violation_count": 0,
+      "severity": "WARNING",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "returns",
+      "rule": "Multiple return rows for same order_item_id",
+      "violation_count": 0,
+      "severity": "INFO",
+      "status": "PASS",
+      "notes": "Check cumulative return_quantity if multiple partial returns exist."
+    },
+    {
+      "dataset": "inventory_snapshots",
+      "rule": "quantity_on_hand >= 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "inventory_snapshots",
+      "rule": "reorder_level >= 0",
+      "violation_count": 0,
+      "severity": "ERROR",
+      "status": "PASS",
+      "notes": ""
+    },
+    {
+      "dataset": "inventory_snapshots",
+      "rule": "Low-stock snapshots (quantity_on_hand <= reorder_level)",
+      "violation_count": 8273,
+      "severity": "INFO",
+      "status": "INFO",
+      "notes": "Zero-stock snapshots: 795; Total snapshots: 96000"
+    },
+    {
+      "dataset": "inventory_snapshots",
+      "rule": "Complete snapshot grid (dates x stores x products)",
+      "violation_count": 0,
+      "severity": "INFO",
+      "status": "PASS",
+      "notes": "Dates=24, Stores=20, Products=200, Expected=96000, Actual=96000"
+    },
+    {
+      "dataset": "web_events",
+      "rule": "Anonymous web events (null customer_id)",
+      "violation_count": 8507,
+      "severity": "INFO",
+      "status": "INFO",
+      "notes": "28.36% of web events are anonymous (expected nullable FK)."
+    },
+    {
+      "dataset": "web_events",
+      "rule": "Web events without product_id",
+      "violation_count": 9840,
+      "severity": "INFO",
+      "status": "INFO",
+      "notes": "32.80% of web events have no product_id (expected nullable FK)."
+    }
+  ]
+}

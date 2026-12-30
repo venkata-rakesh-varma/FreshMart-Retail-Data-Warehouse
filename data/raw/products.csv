@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,unit_price,cost_price,reorder_level,is_active
+P0001,Rice 1,Groceries,DailyChoice,8272.81,4541.14,56,True
+P0002,Cooking Oil 1,Groceries,DailyChoice,7409.0,5327.45,29,True
+P0003,Flour 1,Groceries,UrbanLeaf,5532.49,4428.73,39,True
+P0004,Pulses 1,Groceries,DailyChoice,2105.58,1638.33,11,True
+P0005,Spices 1,Groceries,HomePro,8451.44,5190.64,17,True
+P0006,Rice 2,Groceries,BrightWay,2950.89,2167.51,50,True
+P0007,Cooking Oil 2,Groceries,BrightWay,1488.96,866.12,41,True
+P0008,Flour 2,Groceries,UrbanLeaf,7179.54,3903.41,44,True
+P0009,Pulses 2,Groceries,BrightWay,2946.08,1890.99,18,True
+P0010,Spices 2,Groceries,Nova,7751.56,4334.97,38,True
+P0011,Rice 3,Groceries,UrbanLeaf,1297.25,1035.96,14,True
+P0012,Cooking Oil 3,Groceries,HomePro,2021.94,1232.04,36,True
+P0013,Flour 3,Groceries,Nova,3472.81,2657.4,37,True
+P0014,Pulses 3,Groceries,UrbanLeaf,3663.31,2695.59,54,True
+P0015,Spices 3,Groceries,UrbanLeaf,1129.27,623.64,41,True
+P0016,Rice 4,Groceries,Nova,5142.27,2882.0,37,True
+P0017,Cooking Oil 4,Groceries,UrbanLeaf,2324.55,1693.72,22,True
+P0018,Flour 4,Groceries,DailyChoice,4010.59,2148.39,54,True
+P0019,Pulses 4,Groceries,Nova,176.69,116.74,41,True
+P0020,Spices 4,Groceries,HomePro,892.36,660.85,41,True
+P0021,Rice 5,Groceries,UrbanLeaf,4311.44,3017.34,39,True
+P0022,Cooking Oil 5,Groceries,Nova,6050.92,4561.79,43,True
+P0023,Flour 5,Groceries,HomePro,2323.28,1663.87,47,True
+P0024,Pulses 5,Groceries,DailyChoice,4233.77,2204.9,53,True
+P0025,Spices 5,Groceries,DailyChoice,5386.31,4213.76,10,True
+P0026,Rice 6,Groceries,DailyChoice,4767.56,3389.89,23,True
+P0027,Cooking Oil 6,Groceries,BrightWay,5584.24,3076.41,40,True
+P0028,Flour 6,Groceries,DailyChoice,5420.39,3169.23,24,True
+P0029,Pulses 6,Groceries,BrightWay,7829.41,6299.52,51,True
+P0030,Spices 6,Groceries,Nova,6106.81,4390.21,32,True
+P0031,Rice 7,Groceries,DailyChoice,2290.35,1333.05,37,True
+P0032,Cooking Oil 7,Groceries,Nova,8103.07,6269.19,48,True
+P0033,Flour 7,Groceries,Nova,4526.42,2614.82,45,True
+P0034,Pulses 7,Groceries,Nova,594.6,423.82,36,True
+P0035,Spices 7,Groceries,HomePro,7134.53,5575.39,57,True
+P0036,Rice 8,Groceries,DailyChoice,6327.41,3545.96,33,True
+P0037,Cooking Oil 8,Groceries,Nova,4403.86,2355.36,24,True
+P0038,Flour 8,Groceries,DailyChoice,2337.29,1304.82,32,True
+P0039,Pulses 8,Groceries,BrightWay,2482.74,1664.31,21,True
+P0040,Spices 8,Groceries,BrightWay,4835.96,3111.69,35,True
+P0041,Headphones 1,Electronics,BrightWay,1926.22,1105.36,33,True
+P0042,Charger 1,Electronics,UrbanLeaf,3657.84,2776.65,35,True
+P0043,Speaker 1,Electronics,DailyChoice,5267.87,3862.42,18,True
+P0044,Keyboard 1,Electronics,BrightWay,1277.43,758.63,58,True
+P0045,Mouse 1,Electronics,BrightWay,5376.97,2857.4,21,True
+P0046,Headphones 2,Electronics,DailyChoice,6685.9,4614.89,20,True
+P0047,Charger 2,Electronics,UrbanLeaf,7484.26,4433.15,19,True
+P0048,Speaker 2,Electronics,DailyChoice,5234.73,4107.83,14,True
+P0049,Keyboard 2,Electronics,Nova,5805.34,3284.16,34,True
+P0050,Mouse 2,Electronics,DailyChoice,7667.27,4258.32,46,True
+P0051,Headphones 3,Electronics,DailyChoice,6597.12,4147.96,29,True
+P0052,Charger 3,Electronics,Nova,6807.8,3907.55,37,True
+P0053,Speaker 3,Electronics,HomePro,2695.88,1486.19,32,True
+P0054,Keyboard 3,Electronics,HomePro,2739.31,2136.61,40,True
+P0055,Mouse 3,Electronics,BrightWay,7223.73,4454.91,31,True
+P0056,Headphones 4,Electronics,Nova,7593.63,4980.54,48,True
+P0057,Charger 4,Electronics,HomePro,7038.67,4246.47,10,True
+P0058,Speaker 4,Electronics,DailyChoice,5327.92,3713.87,32,True
+P0059,Keyboard 4,Electronics,Nova,4988.7,3776.98,30,True
+P0060,Mouse 4,Electronics,Nova,2093.8,1544.18,34,True
+P0061,Headphones 5,Electronics,HomePro,8113.52,4578.26,15,True
+P0062,Charger 5,Electronics,BrightWay,6513.91,4758.87,23,True
+P0063,Speaker 5,Electronics,Nova,232.64,156.4,20,True
+P0064,Keyboard 5,Electronics,Nova,2495.44,1991.71,43,True
+P0065,Mouse 5,Electronics,DailyChoice,7943.93,5331.51,39,True
+P0066,Headphones 6,Electronics,BrightWay,2442.73,1734.77,58,True
+P0067,Charger 6,Electronics,UrbanLeaf,7858.82,4509.31,19,True
+P0068,Speaker 6,Electronics,Nova,8068.49,4432.74,54,True
+P0069,Keyboard 6,Electronics,HomePro,557.07,302.54,40,True
+P0070,Mouse 6,Electronics,UrbanLeaf,4706.82,3256.69,28,True
+P0071,Headphones 7,Electronics,UrbanLeaf,6321.65,5168.94,14,True
+P0072,Charger 7,Electronics,Nova,2779.68,1714.83,31,True
+P0073,Speaker 7,Electronics,HomePro,2987.47,2160.0,12,True
+P0074,Keyboard 7,Electronics,UrbanLeaf,5183.99,3984.96,23,True
+P0075,Mouse 7,Electronics,UrbanLeaf,4062.59,2437.93,48,True
+P0076,Headphones 8,Electronics,UrbanLeaf,2263.7,1750.0,58,True
+P0077,Charger 8,Electronics,Nova,1136.61,672.86,50,True
+P0078,Speaker 8,Electronics,UrbanLeaf,7792.21,4754.56,16,True
+P0079,Keyboard 8,Electronics,Nova,3482.46,2821.93,47,True
+P0080,Mouse 8,Electronics,BrightWay,1310.44,922.71,21,True
+P0081,Cookware 1,Home & Kitchen,HomePro,6538.53,4358.93,42,True
+P0082,Storage Box 1,Home & Kitchen,HomePro,4979.22,2890.11,27,True
+P0083,Mixer 1,Home & Kitchen,DailyChoice,3169.12,1706.83,26,True
+P0084,Bottle 1,Home & Kitchen,Nova,7053.17,5454.13,50,True
+P0085,Dinner Set 1,Home & Kitchen,DailyChoice,632.92,456.31,50,True
+P0086,Cookware 2,Home & Kitchen,UrbanLeaf,1307.83,996.12,36,True
+P0087,Storage Box 2,Home & Kitchen,Nova,705.75,525.68,54,True
+P0088,Mixer 2,Home & Kitchen,HomePro,3380.01,2460.03,16,True
+P0089,Bottle 2,Home & Kitchen,BrightWay,334.01,236.58,46,True
+P0090,Dinner Set 2,Home & Kitchen,Nova,4053.83,2623.62,32,True
+P0091,Cookware 3,Home & Kitchen,Nova,1654.46,1258.7,31,True
+P0092,Storage Box 3,Home & Kitchen,Nova,7546.24,4726.97,30,True
+P0093,Mixer 3,Home & Kitchen,BrightWay,4648.46,2954.97,11,True
+P0094,Bottle 3,Home & Kitchen,HomePro,6696.16,4451.66,57,True
+P0095,Dinner Set 3,Home & Kitchen,UrbanLeaf,4927.08,3427.03,21,True
+P0096,Cookware 4,Home & Kitchen,UrbanLeaf,6451.04,4128.13,51,True
+P0097,Storage Box 4,Home & Kitchen,UrbanLeaf,5162.97,4213.27,26,True
+P0098,Mixer 4,Home & Kitchen,Nova,2006.16,1149.66,53,True
+P0099,Bottle 4,Home & Kitchen,HomePro,3842.1,2445.81,29,True
+P0100,Dinner Set 4,Home & Kitchen,Nova,7579.57,4949.09,51,True
+P0101,Cookware 5,Home & Kitchen,HomePro,996.44,550.43,44,True
+P0102,Storage Box 5,Home & Kitchen,DailyChoice,3150.91,2085.48,20,True
+P0103,Mixer 5,Home & Kitchen,Nova,3001.52,1566.43,25,True
+P0104,Bottle 5,Home & Kitchen,Nova,1052.59,587.89,42,True
+P0105,Dinner Set 5,Home & Kitchen,DailyChoice,5932.9,4742.67,51,True
+P0106,Cookware 6,Home & Kitchen,HomePro,858.39,701.21,28,True
+P0107,Storage Box 6,Home & Kitchen,BrightWay,4003.92,2211.61,53,True
+P0108,Mixer 6,Home & Kitchen,HomePro,8174.21,6160.17,32,True
+P0109,Bottle 6,Home & Kitchen,HomePro,5209.58,4237.34,27,True
+P0110,Dinner Set 6,Home & Kitchen,DailyChoice,1309.5,1007.32,19,True
+P0111,Cookware 7,Home & Kitchen,DailyChoice,3285.77,1986.08,34,True
+P0112,Storage Box 7,Home & Kitchen,Nova,262.48,181.08,52,True
+P0113,Mixer 7,Home & Kitchen,UrbanLeaf,4708.7,2878.68,56,True
+P0114,Bottle 7,Home & Kitchen,BrightWay,5044.84,4078.06,57,True
+P0115,Dinner Set 7,Home & Kitchen,Nova,64.36,48.55,46,True
+P0116,Cookware 8,Home & Kitchen,BrightWay,541.34,383.06,10,True
+P0117,Storage Box 8,Home & Kitchen,HomePro,1277.18,875.84,57,True
+P0118,Mixer 8,Home & Kitchen,Nova,184.1,143.61,10,True
+P0119,Bottle 8,Home & Kitchen,UrbanLeaf,6654.27,4903.32,56,True
+P0120,Dinner Set 8,Home & Kitchen,BrightWay,3747.9,2429.63,57,True
+P0121,T-Shirt 1,Fashion,Nova,5330.62,3549.31,19,True
+P0122,Jeans 1,Fashion,HomePro,3059.31,1710.93,48,True
+P0123,Shoes 1,Fashion,BrightWay,7046.14,4405.95,32,True
+P0124,Jacket 1,Fashion,HomePro,4208.27,3149.01,36,True
+P0125,Bag 1,Fashion,Nova,4573.83,2457.72,43,True
+P0126,T-Shirt 2,Fashion,DailyChoice,6654.83,4222.29,58,True
+P0127,Jeans 2,Fashion,DailyChoice,1462.36,941.0,10,True
+P0128,Shoes 2,Fashion,HomePro,3118.27,2318.61,30,True
+P0129,Jacket 2,Fashion,BrightWay,2929.31,2226.61,43,True
+P0130,Bag 2,Fashion,DailyChoice,3556.22,1953.32,59,True
+P0131,T-Shirt 3,Fashion,DailyChoice,590.58,325.66,34,True
+P0132,Jeans 3,Fashion,BrightWay,4641.79,3733.0,28,True
+P0133,Shoes 3,Fashion,UrbanLeaf,5360.75,3084.28,33,True
+P0134,Jacket 3,Fashion,UrbanLeaf,3302.73,2640.3,51,True
+P0135,Bag 3,Fashion,BrightWay,1723.31,1216.72,52,True
+P0136,T-Shirt 4,Fashion,HomePro,4801.23,2675.72,35,True
+P0137,Jeans 4,Fashion,HomePro,6801.27,4241.05,57,True
+P0138,Shoes 4,Fashion,UrbanLeaf,1028.55,822.02,12,True
+P0139,Jacket 4,Fashion,DailyChoice,1806.83,1101.34,42,True
+P0140,Bag 4,Fashion,BrightWay,5969.05,3116.47,52,True
+P0141,T-Shirt 5,Fashion,DailyChoice,6387.53,4095.37,42,True
+P0142,Jeans 5,Fashion,DailyChoice,8194.92,4633.16,45,True
+P0143,Shoes 5,Fashion,UrbanLeaf,2144.51,1589.6,27,True
+P0144,Jacket 5,Fashion,HomePro,3403.5,2442.13,24,True
+P0145,Bag 5,Fashion,BrightWay,6934.21,4468.89,32,True
+P0146,T-Shirt 6,Fashion,UrbanLeaf,7543.56,4000.44,12,True
+P0147,Jeans 6,Fashion,DailyChoice,1785.0,1371.39,16,True
+P0148,Shoes 6,Fashion,DailyChoice,2457.04,1741.35,46,True
+P0149,Jacket 6,Fashion,DailyChoice,2607.85,1721.37,44,True
+P0150,Bag 6,Fashion,Nova,8435.86,4800.29,24,True
+P0151,T-Shirt 7,Fashion,BrightWay,4019.69,2245.95,12,True
+P0152,Jeans 7,Fashion,DailyChoice,4275.0,2676.39,22,True
+P0153,Shoes 7,Fashion,Nova,8152.83,5372.83,17,True
+P0154,Jacket 7,Fashion,BrightWay,1431.62,823.24,15,True
+P0155,Bag 7,Fashion,UrbanLeaf,2326.8,1339.03,47,True
+P0156,T-Shirt 8,Fashion,DailyChoice,689.87,514.61,49,True
+P0157,Jeans 8,Fashion,Nova,8317.53,4782.05,11,True
+P0158,Shoes 8,Fashion,Nova,3214.85,2154.1,59,True
+P0159,Jacket 8,Fashion,BrightWay,7102.98,3714.77,25,True
+P0160,Bag 8,Fashion,UrbanLeaf,7045.21,3663.93,36,True
+P0161,Shampoo 1,Personal Care,UrbanLeaf,2238.87,1441.45,26,True
+P0162,Soap 1,Personal Care,UrbanLeaf,3357.28,2644.14,10,True
+P0163,Toothpaste 1,Personal Care,UrbanLeaf,7686.18,5672.58,50,True
+P0164,Skin Cream 1,Personal Care,Nova,4218.08,2686.74,18,True
+P0165,Perfume 1,Personal Care,BrightWay,1631.14,1306.42,40,True
+P0166,Shampoo 2,Personal Care,UrbanLeaf,5217.41,3521.96,42,True
+P0167,Soap 2,Personal Care,UrbanLeaf,5690.2,4077.09,21,True
+P0168,Toothpaste 2,Personal Care,Nova,4969.53,3112.85,59,True
+P0169,Skin Cream 2,Personal Care,HomePro,4676.94,2684.11,14,True
+P0170,Perfume 2,Personal Care,HomePro,3909.05,2679.39,46,True
+P0171,Shampoo 3,Personal Care,HomePro,5565.03,4144.16,55,True
+P0172,Soap 3,Personal Care,Nova,978.36,705.16,23,True
+P0173,Toothpaste 3,Personal Care,Nova,1013.98,567.19,26,True
+P0174,Skin Cream 3,Personal Care,Nova,8430.56,4781.63,46,True
+P0175,Perfume 3,Personal Care,Nova,7829.81,6334.26,12,True
+P0176,Shampoo 4,Personal Care,Nova,7489.23,4206.52,22,True
+P0177,Soap 4,Personal Care,HomePro,154.98,99.49,10,True
+P0178,Toothpaste 4,Personal Care,Nova,5997.39,3147.53,27,True
+P0179,Skin Cream 4,Personal Care,UrbanLeaf,5935.84,3169.81,43,True
+P0180,Perfume 4,Personal Care,BrightWay,3098.92,1765.08,52,True
+P0181,Shampoo 5,Personal Care,Nova,2910.45,1686.64,14,True
+P0182,Soap 5,Personal Care,UrbanLeaf,5396.44,3507.84,17,True
+P0183,Toothpaste 5,Personal Care,UrbanLeaf,6654.27,4061.13,39,True
+P0184,Skin Cream 5,Personal Care,HomePro,7594.65,4453.92,21,True
+P0185,Perfume 5,Personal Care,HomePro,8060.1,5472.31,50,True
+P0186,Shampoo 6,Personal Care,BrightWay,2666.44,1837.95,24,True
+P0187,Soap 6,Personal Care,Nova,76.45,62.63,24,True
+P0188,Toothpaste 6,Personal Care,Nova,8272.58,5922.42,19,True
+P0189,Skin Cream 6,Personal Care,BrightWay,8222.7,5676.53,53,True
+P0190,Perfume 6,Personal Care,BrightWay,6532.77,4423.63,26,True
+P0191,Shampoo 7,Personal Care,HomePro,1687.56,883.12,56,True
+P0192,Soap 7,Personal Care,Nova,3722.68,2190.48,51,True
+P0193,Toothpaste 7,Personal Care,UrbanLeaf,5607.92,4019.41,33,True
+P0194,Skin Cream 7,Personal Care,BrightWay,8215.23,6467.1,19,True
+P0195,Perfume 7,Personal Care,HomePro,1784.74,1433.21,54,True
+P0196,Shampoo 8,Personal Care,DailyChoice,1325.32,815.43,47,True
+P0197,Soap 8,Personal Care,UrbanLeaf,5806.85,3042.72,39,True
+P0198,Toothpaste 8,Personal Care,HomePro,1524.79,928.51,48,True
+P0199,Skin Cream 8,Personal Care,Nova,2855.83,2136.48,40,True
+P0200,Perfume 8,Personal Care,DailyChoice,1706.56,898.84,13,True
